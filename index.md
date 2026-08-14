@@ -8,9 +8,9 @@ occasion: "Septuagesimä"
 summary: "In Gottes Tailfinger Weinberg arbeiten ganz unterschiedliche Menschen, Gruppen und Generationen. Jeder ist da, weil Gott ihn ruft und einlädt in seine Kirche. Gibt es da wirklich Platz für jeden? Am Ende des Tages lohnt es sich, miteinander in Gottes Weinberg zu arbeiten--auch wenn uns das tagsüber vor manche Fragen stellt."
 source: pfarrplaner
 source_id: "243@www.pfarrplaner.de"
-cover: cover.jpg
+cover: vom-tailfinger-weinberg.jpg
 cover_alt: "Titelbild zur Predigt \"Vom Tailfinger Weinberg\"."
-audio: audio.mp3
+audio: vom-tailfinger-weinberg.mp3
 audio_duration: "12:44"
 legacy_id: 243
 events:
